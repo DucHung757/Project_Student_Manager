@@ -1,0 +1,13 @@
+.vs/
+App.config
+Chart/
+Form1.Designer.cs
+Form1.cs
+Form1.resx
+Program.cs
+Properties/
+Student Manager.csproj
+Student Manager.sln
+bin/
+obj/
+students_data.txt
